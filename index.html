@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sumit</title>
+  <meta name="description" content="Personal site of Sumit — projects, notes and contact." />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta property="og:title" content="Sumit" />
+  <meta property="og:description" content="Personal site of Sumit — projects, notes and contact." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Ctext x='50%25' y='54%25' font-family='system-ui,sans-serif' font-size='34' font-weight='700' fill='%235eead4' text-anchor='middle' dominant-baseline='middle'%3ES%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --panel: #121821;
+      --border: #1f2a37;
+      --text: #e6edf3;
+      --muted: #8b98a9;
+      --accent: #5eead4;
+      --accent-2: #818cf8;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1000px 600px at 80% -10%, rgba(129, 140, 248, 0.16), transparent 60%),
+        radial-gradient(800px 500px at 0% 110%, rgba(94, 234, 212, 0.12), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      min-height: 100%;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0)) , var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 48px 40px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(94, 234, 212, 0.3);
+      background: rgba(94, 234, 212, 0.08);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.2rem, 6vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+    h1 .grad {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    p.lead { margin: 0 0 32px; color: var(--muted); font-size: 1.05rem; max-width: 52ch; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    a.button:hover { transform: translateY(-2px); border-color: var(--accent); background: rgba(94, 234, 212, 0.08); }
+    a.button.primary {
+      background: linear-gradient(90deg, rgba(94,234,212,0.18), rgba(129,140,248,0.18));
+      border-color: rgba(94,234,212,0.45);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 520px) {
+      main { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge"><span class="dot"></span> Live on Vercel</span>
+    <h1>Hi, I'm <span class="grad">Sumit</span>.</h1>
+    <p class="lead">
+      Welcome to my corner of the internet. This site is up and running — more
+      projects, writing and experiments will land here soon.
+    </p>
+    <div class="links">
+      <a class="button primary" href="https://github.com/Sumitgmail1" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="button" href="mailto:sarodesumit46@gmail.com">Get in touch</a>
+    </div>
+    <footer>
+      <span>© <span id="year">2026</span> Sumit</span>
+      <span>Deployed with Vercel</span>
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
