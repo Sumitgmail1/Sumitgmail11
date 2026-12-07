@@ -1,0 +1,17 @@
+{
+  "name": "sumitgmail11",
+  "version": "1.0.0",
+  "description": "Personal site of Sumit — projects, notes and contact.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": ["personal-site", "portfolio"],
+  "author": "Sumit <sarodesumit46@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
